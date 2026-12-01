@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://iglesiadecristousaquen.com/</loc></url>
-  <url><loc>https://iglesiadecristousaquen.com/visitenos.html</loc></url>
-  <url><loc>https://iglesiadecristousaquen.com/somos.html</loc></url>
-  <url><loc>https://iglesiadecristousaquen.com/salvacion.html</loc></url>
-  <url><loc>https://iglesiadecristousaquen.com/recursos.html</loc></url>
-  <url><loc>https://iglesiadecristousaquen.com/privacidad.html</loc></url>
-  <url><loc>https://iglesiadecristousaquen.com/aviso-legal.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://iglesiadecristousaquen.com/</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/en/</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/visitenos.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/visitenos.html"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/visit.html"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/en/visit.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/visitenos.html"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/visit.html"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/somos.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/somos.html"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/about.html"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/en/about.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/somos.html"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/about.html"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/salvacion.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/salvacion.html"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/salvation.html"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/en/salvation.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/salvacion.html"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/salvation.html"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/recursos.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/recursos.html"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/resources.html"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/en/resources.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/recursos.html"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/resources.html"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/privacidad.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/privacidad.html"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/privacy.html"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/en/privacy.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/privacidad.html"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/privacy.html"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/aviso-legal.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/aviso-legal.html"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/legal.html"/></url>
+  <url><loc>https://iglesiadecristousaquen.com/en/legal.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://iglesiadecristousaquen.com/aviso-legal.html"/><xhtml:link rel="alternate" hreflang="en" href="https://iglesiadecristousaquen.com/en/legal.html"/></url>
 </urlset>
