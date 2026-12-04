@@ -1,4 +1,5 @@
-/* Barra del estudio bíblico de los jueves por Zoom.
+/* Barra de avisos: estudio de los jueves (sale miércoles y jueves)
+   y reuniones del domingo (sale sábado y domingo).
    CADA SEMANA solo se cambian estas tres líneas: */
 var ESTUDIO = {
   fecha: "2026-12-03",                       // jueves del estudio (AAAA-MM-DD)
@@ -16,18 +17,40 @@ var ESTUDIO = {
   var hora = b.getUTCHours();
   var dia = 86400000;
 
-  // Próximo jueves (hoy, si es jueves antes de las 9 p.m.)
-  var falta = (4 - b.getUTCDay() + 7) % 7;
-  if (falta === 0 && hora >= 21) falta = 7;
-  var jueves = hoy + falta * dia;
-  var esHoy = falta === 0;
+  var dow = b.getUTCDay(); // 0 domingo … 6 sábado
+
+  // ── Domingo: la barra sale el sábado y el domingo hasta las 12:30 p.m.
+  if (dow === 6 || (dow === 0 && (hora < 12 || (hora === 12 && b.getUTCMinutes() < 30)))) {
+    var manana = dow === 6;
+    var dBar = document.createElement("div");
+    dBar.className = "estudio-bar";
+    dBar.innerHTML =
+      '<a class="estudio-link" href="' + (en ? "/en/visit.html" : "/visitenos.html") + '"><span class="estudio-dot" aria-hidden="true"></span>' +
+      "<strong>" + (en ? (manana ? "Tomorrow, Sunday" : "Today") : (manana ? "Mañana domingo" : "Hoy domingo")) + "</strong>" +
+      '<span class="estudio-txt">' + (en
+        ? "Bible study 9:30 a.m. · Worship 10:30 a.m.<span class=\"estudio-guest\"> · English captions on your phone</span>"
+        : "Estudio bíblico 9:30 a.m. · Adoración 10:30 a.m.<span class=\"estudio-guest\"> · Hotel La Fontana</span>") + "</span>" +
+      '<span class="estudio-more">' + (en ? "Plan your visit" : "Cómo llegar") + " →</span></a>";
+    var poner = function () {
+      var h = document.querySelector("header.top");
+      if (h) h.parentNode.insertBefore(dBar, h);
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", poner);
+    else poner();
+    return;
+  }
+
+  // ── Jueves: la barra sale solo el miércoles y el jueves hasta las 9 p.m.
+  if (!(dow === 3 || (dow === 4 && hora < 21))) return;
+  var esHoy = dow === 4;
+  var jueves = hoy + (esHoy ? 0 : dia);
 
   var p = ESTUDIO.fecha.split("-");
   var conf = Date.UTC(+p[0], +p[1] - 1, +p[2]);
   var vigente = conf === jueves; // la invitación es de este jueves
   var invitado = vigente ? ESTUDIO.invitado : "";
 
-  var cuando = en ? (esHoy ? "Tonight" : "This Thursday") : (esHoy ? "Esta noche" : "Este jueves");
+  var cuando = en ? (esHoy ? "Tonight" : "Tomorrow, Thursday") : (esHoy ? "Esta noche" : "Mañana jueves");
   var texto = en
     ? "Bible study on Zoom, 7:00 p.m. (Bogotá, in Spanish)" + (invitado ? "<span class=\"estudio-guest\"> · with brother " + invitado + "</span>" : "")
     : "Estudio bíblico por Zoom, 7:00 p.m." + (invitado ? "<span class=\"estudio-guest\"> · con el hermano " + invitado + "</span>" : "");
