@@ -64,7 +64,7 @@ Ojo con los nombres: "Wendel Montalvo" se escribe con una sola L.
   (el letrero "Plenitud" está en la calle; en recepción hay ascensor al 3er piso)
 - WhatsApp: +57 305 228 9069 · Correo: iglesiadecristousaquen@gmail.com
 - YouTube: @IglesiadeCRISTO-Usaquén
-- Zoom (misma reunión para jueves y domingo): ID 826 8802 3982, cuenta anfitriona de Ana Soacha.
+- Zoom (misma reunión para jueves y domingo): ID 826 8802 3982. Solo el anfitrión (la cuenta Pro de la iglesia) puede iniciar el live o la grabación.
   El enlace completo está en `zoom/index.html` y `en/live/index.html`.
 - El canto es a capela. Se dice "colecta" (no "ofrenda") y "alabanza" (no "cantos").
 
