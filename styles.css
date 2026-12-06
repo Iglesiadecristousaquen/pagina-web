@@ -449,6 +449,7 @@ nav.links + .cta-new{margin-left:0}
 .infobar p{margin:0;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .infobar .lbl{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--graphite);font-weight:600}
 .infobar b{font-weight:600}
+.infobar p a{color:inherit;text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:3px}
 .infobar-link{margin-left:auto;font-weight:600;color:var(--inkc);text-decoration:none;border-bottom:1.5px solid var(--acc);padding-bottom:2px;white-space:nowrap}
 @media (max-width:760px){.infobar .wrap{flex-direction:column;align-items:flex-start;gap:8px}.infobar-link{margin-left:0;margin-top:4px}}
 
