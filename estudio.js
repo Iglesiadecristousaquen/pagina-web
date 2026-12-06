@@ -19,6 +19,9 @@ var ESTUDIO = {
 
   var dow = b.getUTCDay(); // 0 domingo … 6 sábado
 
+  // Transmisión en vivo por YouTube (jueves desde el 10 dic, domingo desde el 13 dic 2026)
+  var enVivo = hoy >= Date.UTC(2026, 11, 9);
+
   // ── Domingo: la barra sale el sábado y el domingo hasta las 12:30 p.m.
   if (dow === 6 || (dow === 0 && (hora < 12 || (hora === 12 && b.getUTCMinutes() < 30)))) {
     var manana = dow === 6;
@@ -28,8 +31,8 @@ var ESTUDIO = {
       '<a class="estudio-link" href="' + (en ? "/en/visit.html" : "/visitenos.html") + '"><span class="estudio-dot" aria-hidden="true"></span>' +
       "<strong>" + (en ? (manana ? "Tomorrow, Sunday" : "Today") : (manana ? "Mañana domingo" : "Hoy domingo")) + "</strong>" +
       '<span class="estudio-txt">' + (en
-        ? "Bible study 9:30 a.m. · Worship 10:30 a.m.<span class=\"estudio-guest\"> · English captions on your phone</span>"
-        : "Estudio bíblico 9:30 a.m. · Adoración 10:30 a.m.<span class=\"estudio-guest\"> · Hotel La Fontana</span>") + "</span>" +
+        ? "Bible study 9:30 a.m. · Worship 10:30 a.m.<span class=\"estudio-guest\"> · " + (enVivo ? "Also live on YouTube" : "English captions on your phone") + "</span>"
+        : "Estudio bíblico 9:30 a.m. · Adoración 10:30 a.m.<span class=\"estudio-guest\"> · " + (enVivo ? "También en vivo por YouTube" : "Hotel La Fontana") + "</span>") + "</span>" +
       '<span class="estudio-more">' + (en ? "Plan your visit" : "Cómo llegar") + " →</span></a>";
     var poner = function () {
       var h = document.querySelector("header.top");
@@ -52,8 +55,8 @@ var ESTUDIO = {
 
   var cuando = en ? (esHoy ? "Tonight" : "Tomorrow, Thursday") : (esHoy ? "Esta noche" : "Mañana jueves");
   var texto = en
-    ? "Bible study on Zoom, 7:00 p.m. (Bogotá, in Spanish)" + (invitado ? "<span class=\"estudio-guest\"> · with brother " + invitado + "</span>" : "")
-    : "Estudio bíblico por Zoom, 7:00 p.m." + (invitado ? "<span class=\"estudio-guest\"> · con el hermano " + invitado + "</span>" : "");
+    ? "Bible study on Zoom" + (enVivo ? " and YouTube" : "") + ", 7:00 p.m. (Bogotá, in Spanish)" + (invitado ? "<span class=\"estudio-guest\"> · with brother " + invitado + "</span>" : "")
+    : "Estudio bíblico por Zoom" + (enVivo ? " y en vivo por YouTube" : "") + ", 7:00 p.m." + (invitado ? "<span class=\"estudio-guest\"> · con el hermano " + invitado + "</span>" : "");
 
   var bar = document.createElement("div");
   bar.className = "estudio-bar";
