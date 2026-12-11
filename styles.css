@@ -566,6 +566,7 @@ nav.links + .lang{margin-left:0}
 .puntos button[aria-current=true]::before{background:var(--acc);border-color:var(--acc)}
 .pausa-btn{width:44px;height:44px;margin-left:6px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center;color:rgba(255,255,255,.7)}
 .pausa-btn:hover{color:#fff}
+.puntos .pausa-btn::before{content:none}
 .pausa-btn svg{width:12px;height:12px}
 .pausa-btn:focus-visible,.puntos button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.hero .fondo{animation:none}.versos figure,.versos figure.ver{transition:none}.pausa-btn{display:none}}
