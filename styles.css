@@ -541,3 +541,29 @@ nav.links + .lang{margin-left:0}
 .expect article::before{inset:0;z-index:-1;background:radial-gradient(var(--r) circle at var(--cx,-999px) var(--cy,-999px),rgba(var(--c),calc(var(--a)*.22)),transparent 70%)}
 .expect article::after{inset:-1px;padding:1px;background:radial-gradient(calc(var(--r)*.8) circle at calc(var(--cx,-999px) + 1px) calc(var(--cy,-999px) + 1px),rgba(var(--c),var(--a)),transparent 70%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
 @media (hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.expect article::before,.expect article::after{display:none}}
+
+/* ===== Portada: fondo animado y versículos que se turnan =====
+   Colores y velocidad: cambie --azul, --oro, --oro-a y --vel aquí abajo. */
+.hero{--azul:45,95,165;--oro:201,162,39;--oro-a:.35;--vel:20s}
+.hero .fondo{position:absolute;inset:-30%;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(40% 45% at 25% 70%, rgba(var(--azul),.95), transparent 70%),
+    radial-gradient(35% 40% at 75% 30%, rgba(var(--oro),var(--oro-a)), transparent 70%),
+    radial-gradient(45% 50% at 70% 85%, rgba(var(--azul),.7), transparent 70%),
+    radial-gradient(30% 35% at 20% 20%, rgba(var(--oro),calc(var(--oro-a)*.6)), transparent 70%);
+  animation:deriva var(--vel) ease-in-out infinite alternate}
+@keyframes deriva{
+  0%{transform:translate(-8%,6%) rotate(0deg) scale(1)}
+  50%{transform:translate(10%,-8%) rotate(25deg) scale(1.15)}
+  100%{transform:translate(-6%,-6%) rotate(-15deg) scale(1.05)}}
+.hero.pausa .fondo{animation-play-state:paused}
+.versos{display:grid}
+.versos figure{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transition:opacity 1.2s ease,visibility 0s 1.2s}
+.versos figure.ver{opacity:1;visibility:visible;transition:opacity 1.2s ease}
+.puntos{display:flex;gap:6px;margin-top:22px;padding-left:26px}
+.puntos button{width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.puntos button::before{content:"";width:9px;height:9px;border-radius:50%;border:1px solid rgba(255,255,255,.7)}
+.puntos button[aria-current=true]::before{background:var(--acc);border-color:var(--acc)}
+.pausa-btn{position:absolute;right:max(16px,3vw);bottom:14px;z-index:2;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(5,15,32,.35);color:#fff;font:500 13px var(--body);cursor:pointer}
+.pausa-btn:focus-visible,.puntos button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.hero .fondo{animation:none}.versos figure,.versos figure.ver{transition:none}.pausa-btn{display:none}}
