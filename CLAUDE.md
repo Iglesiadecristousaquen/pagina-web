@@ -1,7 +1,7 @@
 # Instrucciones para Claude · Página web de la Iglesia de CRISTO en Usaquén
 
 Lee esto antes de tocar cualquier archivo. Eddie (Edward Parra) es el evangelista y quien
-mantiene la página. Escríbele en español, de forma sencilla y directa. Él te dice "Bro".
+mantiene la página. Escríbele en español, de forma sencilla y directa, y tutéalo. Él te dice "Bro".
 
 ## Qué es este sitio
 

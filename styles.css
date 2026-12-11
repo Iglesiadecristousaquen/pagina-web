@@ -533,3 +533,11 @@ nav.links + .lang{margin-left:0}
 .estudio-go{display:flex;justify-content:center;margin-top:12px;background:var(--gold);color:#1A1405}
 .estudio-close{position:absolute;top:-14px;right:-14px;width:36px;height:36px;border-radius:50%;border:0;background:#fff;color:#0F2B5B;font-size:24px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 @media (max-width:480px){.estudio-bar{font-size:12.5px}.estudio-guest{display:none}.estudio-link{gap:4px 8px;padding:7px 16px}.estudio-close{top:-10px;right:-6px}}
+
+/* Brillo suave que sigue al cursor en las tarjetas .expect (solo computador; ver brillo.js) */
+.expect{--on:0;--r:260px;--c:201,162,39;--a:.5}
+.expect article{position:relative;isolation:isolate}
+.expect article::before,.expect article::after{content:"";position:absolute;pointer-events:none;border-radius:inherit;opacity:var(--on);transition:opacity .35s ease}
+.expect article::before{inset:0;z-index:-1;background:radial-gradient(var(--r) circle at var(--cx,-999px) var(--cy,-999px),rgba(var(--c),calc(var(--a)*.22)),transparent 70%)}
+.expect article::after{inset:-1px;padding:1px;background:radial-gradient(calc(var(--r)*.8) circle at calc(var(--cx,-999px) + 1px) calc(var(--cy,-999px) + 1px),rgba(var(--c),var(--a)),transparent 70%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+@media (hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.expect article::before,.expect article::after{display:none}}
