@@ -556,17 +556,7 @@ nav.links + .lang{margin-left:0}
   0%{transform:translate(-14%,10%) rotate(0deg) scale(1)}
   50%{transform:translate(14%,-12%) rotate(35deg) scale(1.2)}
   100%{transform:translate(-10%,-10%) rotate(-25deg) scale(1.05)}}
-.hero.pausa .fondo{animation-play-state:paused}
 .versos{display:grid}
 .versos figure{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transition:opacity 1.2s ease,visibility 0s 1.2s}
 .versos figure.ver{opacity:1;visibility:visible;transition:opacity 1.2s ease}
-.puntos{display:flex;margin-top:14px;padding-left:16px}
-.puntos button{width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
-.puntos button::before{content:"";width:9px;height:9px;border-radius:50%;border:1px solid rgba(255,255,255,.7)}
-.puntos button[aria-current=true]::before{background:var(--acc);border-color:var(--acc)}
-.pausa-btn{width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center;color:rgba(255,255,255,.7)}
-.pausa-btn:hover{color:#fff}
-.puntos .pausa-btn::before{content:none}
-.pausa-btn svg{width:12px;height:12px}
-.pausa-btn:focus-visible,.puntos button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.hero .fondo{animation:none}}
