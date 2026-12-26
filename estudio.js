@@ -2,9 +2,9 @@
    y reuniones del domingo (sale sábado y domingo).
    CADA SEMANA solo se cambian estas tres líneas: */
 var ESTUDIO = {
-  fecha: "2026-12-03",                       // jueves del estudio (AAAA-MM-DD)
-  invitado: "Wendel Montalvo",               // hermano que dirige el estudio
-  imagen: "/img/estudio/invitacion.jpg?v=2026-12-03"      // invitación de Canva (JPG)
+  fecha: "2026-12-31",                       // jueves del estudio (AAAA-MM-DD)
+  invitado: "Wayne Galloway",               // hermano que dirige el estudio
+  imagen: ""      // invitación de Canva (JPG)
 };
 
 (function () {
